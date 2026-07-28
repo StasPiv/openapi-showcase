@@ -1,0 +1,8 @@
+/vendor/
+node_modules/
+.idea/
+.vscode/
+.env
+*.log
+.claude/
+CLAUDE.md
